@@ -1,6 +1,6 @@
 from sqlalchemy.orm import Session
-from ..models.tables import Contrato
-from ..schemas.schemas import ContratoCreate
+from app.models.tables import Contrato
+from app.schemas.schemas import ContratoCreate
 
 class ContractService:
     @staticmethod

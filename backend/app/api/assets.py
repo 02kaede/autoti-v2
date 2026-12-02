@@ -1,8 +1,8 @@
 from fastapi import APIRouter, Depends, HTTPException
 from sqlalchemy.orm import Session
-from ..core.db import get_db
-from ..services.asset_service import AssetService
-from ..schemas.schemas import Ativo, AtivoCreate, AtivoVincular
+from app.core.db import get_db
+from app.services.asset_service import AssetService
+from app.schemas.schemas import Ativo, AtivoCreate, AtivoVincular
 
 router = APIRouter(prefix="/ativos", tags=["Ativos"])
 

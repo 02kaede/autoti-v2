@@ -1,8 +1,8 @@
 from fastapi import APIRouter, Depends, HTTPException
 from sqlalchemy.orm import Session
-from ..core.db import get_db
-from ..services.contract_service import ContractService
-from ..schemas.schemas import Contrato, ContratoCreate
+from app.core.db import get_db
+from app.services.contract_service import ContractService
+from app.schemas.schemas import Contrato, ContratoCreate
 
 router = APIRouter(prefix="/contratos", tags=["Contratos"])
 

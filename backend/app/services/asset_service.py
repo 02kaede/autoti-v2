@@ -1,6 +1,6 @@
 from sqlalchemy.orm import Session
-from ..models.tables import Ativo, AtivoFuncionario
-from ..schemas.schemas import AtivoCreate, AtivoVincular
+from app.models.tables import Ativo, AtivoFuncionario
+from app.schemas.schemas import AtivoCreate, AtivoVincular
 
 class AssetService:
     @staticmethod

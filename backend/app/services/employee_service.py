@@ -1,6 +1,6 @@
 from sqlalchemy.orm import Session
-from ..models.tables import Funcionario
-from ..schemas.schemas import FuncionarioCreate
+from app.models.tables import Funcionario
+from app.schemas.schemas import FuncionarioCreate
 
 class EmployeeService:
     @staticmethod
