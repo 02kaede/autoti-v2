@@ -1,4 +1,5 @@
 from fastapi import FastAPI
+from fastapi.middleware.cors import CORSMiddleware
 from .core.db import engine, Base
 from .api import employees, contracts, assets
 
@@ -9,6 +10,15 @@ app = FastAPI(
     title="AutoTI API v2",
     description="Backend profissional para o sistema AutoTI",
     version="2.0.0"
+)
+
+# CORS Configuration
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
 )
 
 # Include routers
